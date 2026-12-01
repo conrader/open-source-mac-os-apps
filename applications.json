@@ -21743,6 +21743,23 @@
     },
     {
       "categories" : [
+        "development"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/conrader/swarmhub/v0.8.145/Resources/AppIcon/AppIcon.iconset/icon_512x512.png",
+      "languages" : [
+        "Swift",
+        "Rust"
+      ],
+      "official_site" : "https://swarmhub.org/",
+      "repo_url" : "https://github.com/conrader/swarmhub",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/conrader/swarmhub/v0.8.145/docs/screenshots/light/chat-main-bot.png"
+      ],
+      "short_description" : "Mac chat app for running coding agents locally or on a server over SSH.",
+      "title" : "SwarmHub"
+    },
+    {
+      "categories" : [
         "menubar"
       ],
       "icon_url" : "https://swiftbar.app/images/icon.png",
